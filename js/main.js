@@ -195,15 +195,32 @@ a.cc:hover{border-color:var(--acc)}
 /* ===== EXPÉRIENCES + SECTION « PROJETS & MISSIONS » (accueil) ===== */
 if(page==="home"){
  const css=`#exp .ctr,#pf .ctr{display:block;text-align:center;border:0;margin:0 0 30px}
-#exp .tl{max-width:860px;margin:0 auto}
+.xl{position:relative;margin:50px 0 10px}
+.xl:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--line);transform:translateX(-1px)}
+.xi{position:relative;display:grid;grid-template-columns:1fr 1fr;margin-bottom:44px}
+.xi:before{content:"";position:absolute;left:50%;top:50%;width:18px;height:18px;border-radius:50%;background:#8a90a6;border:4px solid var(--bg);box-shadow:0 0 0 2px var(--line);transform:translate(-50%,-50%);z-index:1}
+.xi.now:before{background:#a855f7;box-shadow:0 0 0 2px #4b2a7a,0 0 14px rgba(168,85,247,.6)}
+.xc{background:#101014;border:1px solid var(--line);border-radius:20px;padding:30px}
+.xi.d .xc{grid-column:2;margin-left:60px}.xi.g .xc{grid-column:1;margin-right:60px}
+.xc .th{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.xc h3{margin:0;font-size:1.4rem}
+.bdg{border:1px solid var(--line);border-radius:99px;padding:3px 14px;font-family:Consolas,monospace;font-size:13px;color:var(--mute)}
+.xi.now .bdg{background:#2a1a40;border-color:#4b2a7a;color:#b57cf7}
+.xc .dt{display:flex;align-items:center;gap:8px;color:var(--mute);font-family:Consolas,monospace;font-size:14px;margin-bottom:14px}
+.xc p{margin:0 0 14px;color:var(--mute);line-height:1.8}
+.xc a{color:var(--acc);font-weight:700;text-decoration:none}
+@media(max-width:760px){.xl:before{left:14px}.xi{grid-template-columns:1fr}.xi:before{left:14px}.xi.d .xc,.xi.g .xc{grid-column:1;margin:0 0 0 46px}}
 #pf{background:#0d0d10;text-align:center;padding:90px 0}
 #pf p.pt{max-width:56ch;margin:0 auto 34px;color:var(--mute);font-size:1.1rem;line-height:1.9}
 #pf .pfb{display:inline-flex;align-items:center;gap:10px;padding:17px 32px;border-radius:12px;font-size:1.05rem;margin:0}`;
  document.head.insertAdjacentHTML("beforeend","<style>"+css+"</style>");
  const par=$("#parcours"), exp=$("#experiences");
  const oldH=par.querySelector(".wrap > h3"); if(oldH) oldH.remove();
- par.insertAdjacentHTML("afterend",'<section id="exp"><div class="wrap"><div class="kicker mono kc">04. Expériences</div><h2 class="ctr">Expériences professionnelles</h2></div></section>');
+ par.insertAdjacentHTML("afterend",'<section id="exp"><div class="wrap"><div class="kicker mono">04. Carrière</div><h2 class="ctr" style="text-align:left">Expérience Professionnelle</h2></div></section>');
  $("#exp .wrap").appendChild(exp);
+ const cal='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>';
+ exp.className="xl";
+ exp.innerHTML=PARCOURS.experiences.map((e,i)=>`<div class="xi ${i%2===0?"d":"g"}${i===0?" now":""}"><div class="xc"><div class="th"><h3>${e.lieu}</h3><span class="bdg">${e.titre}</span></div><div class="dt">${cal}${e.date}</div><p>${e.desc}</p><a href="details.html?id=${e.id}">Voir les missions</a></div></div>`).join("");
  const folder='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>';
  $("#exp").insertAdjacentHTML("afterend",`<section id="pf"><div class="wrap"><div class="kicker mono">05. Portfolio</div><h2 class="ctr">Projets &amp; Missions</h2><p class="pt">Mes projets de formation et mes missions de stage sont regroupés sur une page dédiée, avec captures d'écran et documents.</p><a class="btn pfb" href="projects.html">${folder}Accéder au Portfolio</a></div></section>`);
 }

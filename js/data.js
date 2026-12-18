@@ -31,8 +31,8 @@ const PARCOURS={
     {date:"2023 — 2024",titre:"Baccalauréat scientifique",lieu:"Lycée Seydina Limamou Laye, Dakar, Sénégal",desc:"Obtention du baccalauréat scientifique."}
   ],
   experiences:[
-    {id:"stage_aalia",date:"Juillet — Août · année à compléter",titre:"Stage",lieu:"aalia.tech",desc:"Stage réalisé dans le cadre du BTS SIO option SISR. (À compléter : vos missions)"},
-    {id:"stage_mairie",date:"Novembre — Janvier · années à compléter",titre:"Stage",lieu:"Mairie de Saint-Denis",desc:"Stage réalisé dans le cadre du BTS SIO option SISR. (À compléter : vos missions)"}
+    {id:"stage_mairie",date:"Novembre — Janvier · années à compléter",titre:"Stage",lieu:"Mairie de Saint-Denis",desc:"Stage réalisé dans le cadre du BTS SIO option SISR. (À compléter : vos missions)"},
+    {id:"stage_aalia",date:"Juillet — Août · année à compléter",titre:"Stage",lieu:"aalia.tech",desc:"Stage réalisé dans le cadre du BTS SIO option SISR. (À compléter : vos missions)"}
   ]
 };
 /* categorie : "stage" | "formation"  — image : captures à déposer dans assets/projects/ */
