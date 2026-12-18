@@ -31,20 +31,20 @@ const PARCOURS={
     {date:"2023 — 2024",titre:"Baccalauréat scientifique",lieu:"Lycée Seydina Limamou Laye, Dakar, Sénégal",desc:"Obtention du baccalauréat scientifique."}
   ],
   experiences:[
-    {id:"stage_mairie",date:"Novembre — Janvier · années à compléter",titre:"Stage",lieu:"Mairie de Saint-Denis",desc:"Stage réalisé dans le cadre du BTS SIO option SISR. (À compléter : vos missions)"},
-    {id:"stage_aalia",date:"Juillet — Août · année à compléter",titre:"Stage",lieu:"aalia.tech",desc:"Stage réalisé dans le cadre du BTS SIO option SISR. (À compléter : vos missions)"}
+    {id:"stage_aalia",date:"Juillet — Août 2026",titre:"Stage",lieu:"aalia.tech",desc:"Stage réalisé dans le cadre du BTS SIO option SISR. (À compléter : vos missions)"},
+    {id:"stage_mairie",date:"Novembre 2025 — Janvier 2026",titre:"Stage",lieu:"Mairie de Saint-Denis",desc:"Stage réalisé dans le cadre du BTS SIO option SISR. (À compléter : vos missions)"}
   ]
 };
 /* categorie : "stage" | "formation"  — image : captures à déposer dans assets/projects/ */
 const PROJETS=[
-  {id:"stage_aalia",type:"stage",titre:"Stage chez aalia.tech",categorie:"stage",date:"Juillet — Août",icone:"briefcase",couleur:"#14b8a6",fond:"#0f2a28",image:"assets/projects/aalia.jpg",
-   resume:"Stage de juillet à août chez aalia.tech. (À compléter : une phrase sur l'entreprise et vos missions.)",
+  {id:"stage_aalia",type:"stage",titre:"Stage chez aalia.tech",categorie:"stage",date:"Juillet — Août 2026",icone:"briefcase",couleur:"#14b8a6",fond:"#0f2a28",image:"assets/projects/aalia.jpg",
+   resume:"Stage de juillet à août 2026 chez aalia.tech. (À compléter : une phrase sur l'entreprise et vos missions.)",
    contexte:"Stage réalisé dans le cadre du BTS SIO option SISR. (À compléter : présentation de l'entreprise, votre rôle, votre tuteur.)",
    technos:[],
    missions:["À compléter : mission 1","À compléter : mission 2","À compléter : mission 3"],
    competences:[],captures:[],documents:[]},
-  {id:"stage_mairie",type:"stage",titre:"Stage à la Mairie de Saint-Denis",categorie:"stage",date:"Novembre — Janvier",icone:"briefcase",couleur:"#eab308",fond:"#2a2410",image:"assets/projects/mairie.jpg",
-   resume:"Stage de novembre à janvier à la Mairie de Saint-Denis. (À compléter : une phrase sur le service et vos missions.)",
+  {id:"stage_mairie",type:"stage",titre:"Stage à la Mairie de Saint-Denis",categorie:"stage",date:"Novembre 2025 — Janvier 2026",icone:"briefcase",couleur:"#eab308",fond:"#2a2410",image:"assets/projects/mairie.jpg",
+   resume:"Stage de novembre 2025 à janvier 2026 à la Mairie de Saint-Denis. (À compléter : une phrase sur le service et vos missions.)",
    contexte:"Stage réalisé dans le cadre du BTS SIO option SISR. (À compléter : présentation du service informatique, votre rôle, votre tuteur.)",
    technos:[],
    missions:["À compléter : mission 1","À compléter : mission 2","À compléter : mission 3"],
