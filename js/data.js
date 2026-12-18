@@ -37,19 +37,19 @@ const PARCOURS={
 };
 /* categorie : "stage" | "formation"  — image : captures à déposer dans assets/projects/ */
 const PROJETS=[
-  {id:"sio_sys",type:"atelier",titre:"Ateliers Systèmes",categorie:"formation",date:"2025 — 2027",icone:"server",couleur:"blue",image:"assets/projects/sio_sys.jpg",
+  {id:"sio_sys",type:"atelier",titre:"Ateliers Systèmes",categorie:"formation",date:"2025 — 2027",icone:"server",couleur:"#3b82f6",fond:"#12203d",image:"assets/projects/sio_sys.jpg",
    resume:"Administration de Windows Server et de Linux dans des environnements virtualisés (VMware). Installation, configuration des services et gestion des postes Windows 10.",
    contexte:"Ateliers réalisés pendant le BTS SIO option SISR à l'ITIC Paris. (À compléter : sujet, consignes, durée)",
    technos:["Windows Server","Windows 10","Linux","VMware"],
    missions:["À compléter : étape 1","À compléter : étape 2","À compléter : étape 3"],
    competences:[],captures:[],documents:[]},
-  {id:"sio_net",type:"atelier",titre:"Ateliers Réseaux",categorie:"formation",date:"2025 — 2027",icone:"network",couleur:"orange",image:"assets/projects/sio_net.jpg",
+  {id:"sio_net",type:"atelier",titre:"Ateliers Réseaux",categorie:"formation",date:"2025 — 2027",icone:"network",couleur:"#f97316",fond:"#2a1a10",image:"assets/projects/sio_net.jpg",
    resume:"Architecture et paramétrage d'équipements réseau avec MikroTik et pfSense. Simulation et validation de topologies sous GNS3.",
    contexte:"Ateliers réalisés pendant le BTS SIO option SISR à l'ITIC Paris. (À compléter : sujet, consignes, durée)",
    technos:["MikroTik","pfSense","GNS3"],
    missions:["À compléter : étape 1","À compléter : étape 2","À compléter : étape 3"],
    competences:[],captures:[],documents:[]},
-  {id:"bts_exam",type:"examen",titre:"Dossiers d'Examen",categorie:"formation",date:"Session "+"2026-2027",icone:"file",
+  {id:"bts_exam",type:"examen",titre:"Dossiers d'Examen",categorie:"formation",date:"Session "+"2026-2027",icone:"file",couleur:"#a45df0",fond:"#2a1a40",
    resume:"Mes travaux produits pour la soutenance devant le jury du BTS : contextes de réalisation, fiches méthodologiques de résolution de problèmes techniques et documentation associée.",
    image:"assets/projects/bts.jpg",
    contexte:"Dossiers présentés au jury dans le cadre des épreuves professionnelles du BTS SIO option SISR. (À compléter)",
