@@ -255,3 +255,29 @@ if(page==="projects"){
  document.querySelectorAll(".fb2 button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".fb2 button").forEach(x=>x.classList.remove("on"));b.classList.add("on");draw(b.dataset.f)});
  draw("all");
 }
+
+/* ===== MENU : trait sous la rubrique en cours (défilement sur l'accueil, page en cours ailleurs) ===== */
+(function(){
+ const css=`#nav a{position:relative}
+#nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:2px;border-radius:2px;background:var(--acc);transform:scaleX(0);transition:transform .25s}
+#nav a.on{background:transparent;color:var(--ink)}
+#nav a.on::after{transform:scaleX(1)}
+@media(max-width:760px){#nav a::after{left:0;right:auto;width:36px}}
+@media(prefers-reduced-motion:reduce){#nav a::after{transition:none}}`;
+ document.head.insertAdjacentHTML("beforeend","<style>"+css+"</style>");
+ if(page==="details"){const a=document.querySelector('#nav a[data-p="projects.html"]');if(a)a.classList.add("on")}
+ if(page!=="home")return;
+ const MAP={home:"index.html#home",about:"index.html#about",stack:"index.html#about",parcours:"index.html#parcours",exp:"index.html#parcours",pf:"projects.html",contact:"index.html#contact"};
+ const links=[...document.querySelectorAll("#nav a")];let cur="";
+ const upd=()=>{
+  const secs=[...document.querySelectorAll("main > section")];if(!secs.length)return;
+  let id=secs[0].id;
+  secs.forEach(s=>{if(s.getBoundingClientRect().top<=120)id=s.id});
+  const de=document.documentElement;
+  if(de.scrollHeight>window.innerHeight+10&&window.innerHeight+window.scrollY>=de.scrollHeight-4)id="contact";
+  const h=MAP[id];if(!h||h===cur)return;cur=h;
+  links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")===h));
+ };
+ window.addEventListener("scroll",()=>requestAnimationFrame(upd),{passive:true});
+ window.addEventListener("resize",upd);window.addEventListener("load",upd);upd();
+})();
