@@ -31,12 +31,24 @@ const PARCOURS={
     {date:"2023 — 2024",titre:"Baccalauréat scientifique",lieu:"Lycée Seydina Limamou Laye, Dakar, Sénégal",desc:"Obtention du baccalauréat scientifique."}
   ],
   experiences:[
-    {id:"stage",date:"Date début – date fin",titre:"Stage 1",lieu:"Nom de l'entreprise",desc:"Missions principales. (À compléter)"},
-    {id:"stage",date:"Date début – date fin",titre:"Stage 2",lieu:"Nom de l'entreprise",desc:"À compléter"}
+    {id:"stage_aalia",date:"Juillet — Août · année à compléter",titre:"Stage",lieu:"aalia.tech",desc:"Stage réalisé dans le cadre du BTS SIO option SISR. (À compléter : vos missions)"},
+    {id:"stage_mairie",date:"Novembre — Janvier · années à compléter",titre:"Stage",lieu:"Mairie de Saint-Denis",desc:"Stage réalisé dans le cadre du BTS SIO option SISR. (À compléter : vos missions)"}
   ]
 };
 /* categorie : "stage" | "formation"  — image : captures à déposer dans assets/projects/ */
 const PROJETS=[
+  {id:"stage_aalia",type:"stage",titre:"Stage chez aalia.tech",categorie:"stage",date:"Juillet — Août",icone:"briefcase",couleur:"#14b8a6",fond:"#0f2a28",image:"assets/projects/aalia.jpg",
+   resume:"Stage de juillet à août chez aalia.tech. (À compléter : une phrase sur l'entreprise et vos missions.)",
+   contexte:"Stage réalisé dans le cadre du BTS SIO option SISR. (À compléter : présentation de l'entreprise, votre rôle, votre tuteur.)",
+   technos:[],
+   missions:["À compléter : mission 1","À compléter : mission 2","À compléter : mission 3"],
+   competences:[],captures:[],documents:[]},
+  {id:"stage_mairie",type:"stage",titre:"Stage à la Mairie de Saint-Denis",categorie:"stage",date:"Novembre — Janvier",icone:"briefcase",couleur:"#eab308",fond:"#2a2410",image:"assets/projects/mairie.jpg",
+   resume:"Stage de novembre à janvier à la Mairie de Saint-Denis. (À compléter : une phrase sur le service et vos missions.)",
+   contexte:"Stage réalisé dans le cadre du BTS SIO option SISR. (À compléter : présentation du service informatique, votre rôle, votre tuteur.)",
+   technos:[],
+   missions:["À compléter : mission 1","À compléter : mission 2","À compléter : mission 3"],
+   competences:[],captures:[],documents:[]},
   {id:"sio_sys",type:"atelier",titre:"Ateliers Systèmes",categorie:"formation",date:"2025 — 2027",icone:"server",couleur:"#3b82f6",fond:"#12203d",image:"assets/projects/sio_sys.jpg",
    resume:"Administration de Windows Server et de Linux dans des environnements virtualisés (VMware). Installation, configuration des services et gestion des postes Windows 10.",
    contexte:"Ateliers réalisés pendant le BTS SIO option SISR à l'ITIC Paris. (À compléter : sujet, consignes, durée)",
